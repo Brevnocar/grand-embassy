@@ -113,7 +113,7 @@ export const IMAGES: Record<ImageKey, ImageAsset> = {
   peterSaardam: asset(
     'peterSaardam',
     'peter-saardam',
-    [600, 846],
+    [600, 850],
     846,
     999,
     {
