@@ -1,0 +1,363 @@
+{
+  "peter-kneller": {
+    "width": 1100,
+    "height": 1833,
+    "variants": [
+      {
+        "width": 700,
+        "height": 1167,
+        "file": "peter-kneller-700.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1833,
+        "file": "peter-kneller-1100.webp"
+      }
+    ]
+  },
+  "peter-russian-dress": {
+    "width": 1000,
+    "height": 1469,
+    "variants": [
+      {
+        "width": 700,
+        "height": 1028,
+        "file": "peter-russian-dress-700.webp"
+      },
+      {
+        "width": 1000,
+        "height": 1469,
+        "file": "peter-russian-dress-1000.webp"
+      }
+    ]
+  },
+  "peter-holland": {
+    "width": 700,
+    "height": 503,
+    "variants": [
+      {
+        "width": 700,
+        "height": 503,
+        "file": "peter-holland-700.webp"
+      }
+    ]
+  },
+  "peter-saardam": {
+    "width": 846,
+    "height": 999,
+    "variants": [
+      {
+        "width": 600,
+        "height": 709,
+        "file": "peter-saardam-600.webp"
+      },
+      {
+        "width": 846,
+        "height": 999,
+        "file": "peter-saardam-850.webp"
+      }
+    ]
+  },
+  "route-map-1699": {
+    "width": 1010,
+    "height": 466,
+    "variants": [
+      {
+        "width": 1010,
+        "height": 466,
+        "file": "route-map-1699-1010.webp"
+      }
+    ]
+  },
+  "embassy-storck": {
+    "width": 2200,
+    "height": 1675,
+    "variants": [
+      {
+        "width": 1000,
+        "height": 761,
+        "file": "embassy-storck-1000.webp"
+      },
+      {
+        "width": 1600,
+        "height": 1218,
+        "file": "embassy-storck-1600.webp"
+      },
+      {
+        "width": 2200,
+        "height": 1675,
+        "file": "embassy-storck-2200.webp"
+      }
+    ]
+  },
+  "practice-fight": {
+    "width": 1600,
+    "height": 1195,
+    "variants": [
+      {
+        "width": 900,
+        "height": 672,
+        "file": "practice-fight-900.webp"
+      },
+      {
+        "width": 1400,
+        "height": 1046,
+        "file": "practice-fight-1400.webp"
+      },
+      {
+        "width": 1600,
+        "height": 1195,
+        "file": "practice-fight-1600.webp"
+      }
+    ]
+  },
+  "deptford-maclise": {
+    "width": 2000,
+    "height": 1248,
+    "variants": [
+      {
+        "width": 900,
+        "height": 562,
+        "file": "deptford-maclise-900.webp"
+      },
+      {
+        "width": 1400,
+        "height": 873,
+        "file": "deptford-maclise-1400.webp"
+      },
+      {
+        "width": 2000,
+        "height": 1248,
+        "file": "deptford-maclise-2000.webp"
+      }
+    ]
+  },
+  "deptford-plan": {
+    "width": 1400,
+    "height": 1045,
+    "variants": [
+      {
+        "width": 900,
+        "height": 672,
+        "file": "deptford-plan-900.webp"
+      },
+      {
+        "width": 1400,
+        "height": 1045,
+        "file": "deptford-plan-1400.webp"
+      }
+    ]
+  },
+  "zaandam-interior": {
+    "width": 1400,
+    "height": 911,
+    "variants": [
+      {
+        "width": 900,
+        "height": 585,
+        "file": "zaandam-interior-900.webp"
+      },
+      {
+        "width": 1400,
+        "height": 911,
+        "file": "zaandam-interior-1400.webp"
+      }
+    ]
+  },
+  "wildianum": {
+    "width": 2200,
+    "height": 1415,
+    "variants": [
+      {
+        "width": 1000,
+        "height": 643,
+        "file": "wildianum-1000.webp"
+      },
+      {
+        "width": 1600,
+        "height": 1029,
+        "file": "wildianum-1600.webp"
+      },
+      {
+        "width": 2200,
+        "height": 1415,
+        "file": "wildianum-2200.webp"
+      }
+    ]
+  },
+  "lefort": {
+    "width": 1000,
+    "height": 1231,
+    "variants": [
+      {
+        "width": 700,
+        "height": 862,
+        "file": "lefort-700.webp"
+      },
+      {
+        "width": 1000,
+        "height": 1231,
+        "file": "lefort-1000.webp"
+      }
+    ]
+  },
+  "leopold-i": {
+    "width": 1100,
+    "height": 1313,
+    "variants": [
+      {
+        "width": 700,
+        "height": 835,
+        "file": "leopold-i-700.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1313,
+        "file": "leopold-i-1100.webp"
+      }
+    ]
+  },
+  "amsterdam-ij": {
+    "width": 1400,
+    "height": 1689,
+    "variants": [
+      {
+        "width": 900,
+        "height": 1086,
+        "file": "amsterdam-ij-900.webp"
+      },
+      {
+        "width": 1400,
+        "height": 1689,
+        "file": "amsterdam-ij-1400.webp"
+      }
+    ]
+  },
+  "shipyard": {
+    "width": 2200,
+    "height": 1207,
+    "variants": [
+      {
+        "width": 1000,
+        "height": 548,
+        "file": "shipyard-1000.webp"
+      },
+      {
+        "width": 1600,
+        "height": 878,
+        "file": "shipyard-1600.webp"
+      },
+      {
+        "width": 2200,
+        "height": 1207,
+        "file": "shipyard-2200.webp"
+      }
+    ]
+  },
+  "london-hollar": {
+    "width": 2200,
+    "height": 1753,
+    "variants": [
+      {
+        "width": 1000,
+        "height": 796,
+        "file": "london-hollar-1000.webp"
+      },
+      {
+        "width": 1600,
+        "height": 1275,
+        "file": "london-hollar-1600.webp"
+      },
+      {
+        "width": 2200,
+        "height": 1753,
+        "file": "london-hollar-2200.webp"
+      }
+    ]
+  },
+  "vienna": {
+    "width": 2200,
+    "height": 939,
+    "variants": [
+      {
+        "width": 1000,
+        "height": 427,
+        "file": "vienna-1000.webp"
+      },
+      {
+        "width": 1600,
+        "height": 683,
+        "file": "vienna-1600.webp"
+      },
+      {
+        "width": 2200,
+        "height": 939,
+        "file": "vienna-2200.webp"
+      }
+    ]
+  },
+  "konigsberg": {
+    "width": 1400,
+    "height": 1196,
+    "variants": [
+      {
+        "width": 900,
+        "height": 769,
+        "file": "konigsberg-900.webp"
+      },
+      {
+        "width": 1400,
+        "height": 1196,
+        "file": "konigsberg-1400.webp"
+      }
+    ]
+  },
+  "riga": {
+    "width": 1400,
+    "height": 1169,
+    "variants": [
+      {
+        "width": 900,
+        "height": 751,
+        "file": "riga-900.webp"
+      },
+      {
+        "width": 1400,
+        "height": 1169,
+        "file": "riga-1400.webp"
+      }
+    ]
+  },
+  "medal-voyage": {
+    "width": 1100,
+    "height": 1135,
+    "variants": [
+      {
+        "width": 700,
+        "height": 722,
+        "file": "medal-voyage-700.webp"
+      },
+      {
+        "width": 1100,
+        "height": 1135,
+        "file": "medal-voyage-1100.webp"
+      }
+    ]
+  },
+  "menshikov": {
+    "width": 1000,
+    "height": 1526,
+    "variants": [
+      {
+        "width": 700,
+        "height": 1068,
+        "file": "menshikov-700.webp"
+      },
+      {
+        "width": 1000,
+        "height": 1526,
+        "file": "menshikov-1000.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+﻿(async()=>{const ua='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';const t=await (await fetch('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap&subset=cyrillic,latin',{headers:{'User-Agent':ua}})).text();console.log(t.slice(0,1800));})();

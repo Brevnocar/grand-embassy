@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="2" fill="#f4eee2"/>
+  <rect x="4.5" y="4.5" width="55" height="55" fill="none" stroke="#6e1f2a" stroke-width="1"/>
+  <rect x="8.5" y="8.5" width="47" height="47" fill="none" stroke="#b08a4f" stroke-width=".6"/>
+  <text x="32" y="39" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#6e1f2a">ВП</text>
+  <path d="M22 45h20" stroke="#6e1f2a" stroke-width=".7"/>
+  <text x="32" y="51" text-anchor="middle" font-family="Georgia, serif" font-size="4.5" letter-spacing="1.2" fill="#6e1f2a">1697–1698</text>
+</svg>
